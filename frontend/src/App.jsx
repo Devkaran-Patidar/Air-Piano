@@ -111,7 +111,7 @@ function App() {
   return (
     <div className="app">
       <div className="glass-container">
-        <h1 className="title"> Air Piano .... </h1>
+        <h1 className="title"> 🎶 PianoWave ... </h1>
         <div className="content-row">
           <div className="camera-section">
             <HandGesture onFingerMove={handleFingerMove} />

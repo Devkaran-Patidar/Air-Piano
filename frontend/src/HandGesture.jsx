@@ -252,6 +252,7 @@ function HandGesture({ onFingerMove }) {
         display: "flex",
         flexDirection: "column",
         justifyContent: "center",
+        padding: "17px",
       }}
     >
       {loading && (
